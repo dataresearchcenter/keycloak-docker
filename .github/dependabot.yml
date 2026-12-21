@@ -7,4 +7,5 @@ updates:
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
-      interval: "hourly"
+      interval: "cron"
+      cronjob: "5 * * * *"
